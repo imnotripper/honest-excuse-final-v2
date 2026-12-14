@@ -36,3 +36,6 @@ winner #1 beats #2 (concrete final_v2 object > calendar summary),
 #3/#5/#6/#8 (specific, recognisable, too honest to be safe).
 #1 is the only line a boss might forgive because everyone has
 renamed final_v2 — honesty and relatability in the same object.
+
+Re-verified before submission: final line unchanged, 123 of 280
+characters, single line, no padding.
